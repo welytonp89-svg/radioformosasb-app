@@ -62,7 +62,7 @@
     w.id = 'rfi';
     var head =
       '<div class="h">' + (icon ? '<img alt="" src="' + icon + '">' : '') +
-      '<div><div class="t">Baixe o app da Rádio Formosa</div>' +
+      '<div><div class="t">Baixe o app da Rádio Formosa News</div>' +
       '<div class="s">87,9 FM • Ouça mais fácil, direto da tela do celular</div></div></div>';
     var body;
     if (isIOS) {

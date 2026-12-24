@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "apk": "https://raw.githubusercontent.com/welytonp89-svg/radioformosasb-app/main/Radio-Formosa-SB-87-9.apk",
-  "sha256": "9852801c05d41cbe987c32afac97b5930bc0ae4a81d38e199f26b2f61c1242b6",
-  "notes": "Novo botão de câmera no topo: veja a câmera do estúdio da rádio em tela cheia."
+  "sha256": "90041b0b82f315cc75a481380555e11c50dd2174b1c5719791f91fc4c9f2ccef",
+  "notes": "O app agora se chama Rádio Formosa News."
 }
