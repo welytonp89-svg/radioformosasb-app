@@ -1,7 +1,4 @@
-{
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apk": "https://raw.githubusercontent.com/welytonp89-svg/radioformosasb-app/main/Radio-Formosa-SB-87-9.apk",
-  "sha256": "1e20d5de7e882c0da24fff7196a27a03007ef8e3ad02f90049b08c66096f4b52",
-  "notes": "Nova logo da Rádio Formosa News."
-}
+{"versionCode": 9, "versionName": "1.0.8",
+ "apk": "https://raw.githubusercontent.com/welytonp89-svg/radioformosasb-app/main/Radio-Formosa-SB-87-9.apk",
+ "sha256": "4748205ac5ac27b5a97aff38b6019d8e1ee5bc243077d84ea190e42e2cdbd0af",
+ "notes": "Logo nova tambem na notificacao e na tela de bloqueio."}
