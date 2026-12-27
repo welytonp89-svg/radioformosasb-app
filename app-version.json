@@ -1,4 +1,4 @@
-{"versionCode": 11, "versionName": "1.0.10",
+{"versionCode": 12, "versionName": "1.0.11",
  "apk": "https://raw.githubusercontent.com/welytonp89-svg/radioformosasb-app/main/Radio-Formosa-SB-87-9.apk",
- "sha256": "fef1d270efbbe2178150c0688785619eda03a892f64f70ad6f6557712e7f262e",
- "notes": "Logo mais nitida na notificacao do player."}
+ "sha256": "3594496de8c2ebbe3c4e938c3c45257c1d6f9d4f44454b613efe9b123f0fa6be",
+ "notes": "Depois de uma pausa (video do WhatsApp, ligacao) o player volta direto para o ao vivo, sem ficar atrasado."}
